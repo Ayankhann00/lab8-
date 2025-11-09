@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>🍰 My Recipe Vault</h1>
+        <p class="subtitle">Create, Collect & Cook with Style</p>
+      </header>
+
+      <main>
+        <form id="recipe-form" class="recipe-form">
+          <h2>➕ Add New Recipe</h2>
+          <input
+            type="text"
+            id="recipe-name"
+            placeholder="Recipe Name"
+            required
+          />
+          <textarea
+            id="recipe-ingredients"
+            placeholder="Ingredients"
+            required
+          ></textarea>
+          <textarea
+            id="recipe-instructions"
+            placeholder="Instructions"
+            required
+          ></textarea>
+          <button type="submit">Add Recipe</button>
+        </form>
+
+        <section id="recipes" class="recipe-list"></section>
+      </main>
+    </div>
+
+    <footer>
+      <p>Made with 💖 by Ayan Khan</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
